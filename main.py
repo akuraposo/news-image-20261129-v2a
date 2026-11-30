@@ -645,13 +645,13 @@ BRIEF_COLS = [
             "Pakistan sends troops to Saudi Arabia vs Houthis.",
         ]),
         ("WORLD", icon_gavel, [
-            "Duterte ICC trial opens; first Asian ex-leader tried there.",
+            "Duterte ICC trial due 30 Nov; first Asian ex-leader tried.",
             "Tribunal rejects Argentina's bid to halt Sea Lion oil.",
         ]),
         ("ASIA - EUROPE - BRITAIN", icon_flame, [
             "Myanmar airstrikes kill 50-70 civilians, incl. children.",
             "Tens of thousands rally in Tbilisi for Georgia's EU path.",
-            "Kim Jong Un to pay a state visit to China.",
+            "Kim inspects arms school before China visit.",
             "Lakenheath drones repelled.",
         ]),
     ],
